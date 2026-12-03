@@ -2,6 +2,7 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import { setApiBaseUrl } from '@open-mercato/cezar-api-client'
 import { App } from './app'
+import { startFrenchTranslation } from './lib/i18n-fr/translate'
 import './styles/index.css'
 
 /**
@@ -33,6 +34,8 @@ declare global {
 window.__cezBootDone?.()
 
 setApiBaseUrl(resolveApiBase())
+// Fork français : traduit l'affichage (voir lib/i18n-fr/translate.ts).
+startFrenchTranslation()
 
 const container = document.getElementById('root')
 if (!container) throw new Error('cezar: #root container is missing from index.html')
