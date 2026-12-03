@@ -5130,5 +5130,6 @@
   "the Cursor CLI": "la CLI Cursor",
   "the Antigravity CLI": "la CLI Antigravity",
   "Install Gemini CLI (npm install -g @google/gemini-cli). Gemini CLI needs an API key (aistudio.google.com), Vertex AI, or a Workspace/Code Assist license — personal Google sign-in no longer works for Gemini CLI.": "Installez Gemini CLI (npm install -g @google/gemini-cli). Gemini CLI demande une clé API (aistudio.google.com), Vertex AI ou une licence Workspace/Code Assist — la connexion Google personnelle ne fonctionne plus pour Gemini CLI.",
-  "Install OMP (https://omp.sh). omp keeps its login in its own auth store — run `omp` once and log in; provider API keys in the environment (e.g. OPENROUTER_API_KEY / ANTHROPIC_API_KEY / OPENAI_API_KEY) also work": "Installez OMP (https://omp.sh). omp garde sa connexion dans son propre stockage — lancez `omp` une fois et connectez-vous ; les clés API des fournisseurs dans l’environnement (ex. OPENROUTER_API_KEY / ANTHROPIC_API_KEY / OPENAI_API_KEY) fonctionnent aussi"
+  "Install OMP (https://omp.sh). omp keeps its login in its own auth store — run `omp` once and log in; provider API keys in the environment (e.g. OPENROUTER_API_KEY / ANTHROPIC_API_KEY / OPENAI_API_KEY) also work": "Installez OMP (https://omp.sh). omp garde sa connexion dans son propre stockage — lancez `omp` une fois et connectez-vous ; les clés API des fournisseurs dans l’environnement (ex. OPENROUTER_API_KEY / ANTHROPIC_API_KEY / OPENAI_API_KEY) fonctionnent aussi",
+  "Keep this machine’s": "Garder celle de cette machine"
 }
